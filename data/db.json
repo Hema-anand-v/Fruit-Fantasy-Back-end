@@ -1,0 +1,135 @@
+{
+  "users": [
+    {
+      "id": "a978",
+      "fullName": "John Doe",
+      "email": "johndoe@gmail.com",
+      "phone": "7212211152",
+      "gender": "Male",
+      "address": "No 23, Vivekananda Nagar,K S nagar",
+      "state": "Karnataka",
+      "dob": "1977-01-19",
+      "username": "johndoe",
+      "password": "John@123",
+      "role": "admin"
+    },
+    {
+      "id": "a92d",
+      "fullName": "Krishna Prakash",
+      "email": "krishna@gmail.com",
+      "phone": "9809778900",
+      "gender": "Female",
+      "address": "K M Nagar, Bangalore",
+      "state": "Karnataka",
+      "dob": "2005-12-27",
+      "username": "Krishna",
+      "password": "krishna@123",
+      "role": "user"
+    },
+    {
+      "id": "u1776927756410",
+      "fullName": "Shyam Sundar",
+      "email": "shyam@gmail.com",
+      "username": "Shyam",
+      "password": "shyam@123",
+      "role": "user",
+      "phone": "9987129812",
+      "gender": "Male",
+      "address": "Langrove Gardens, Bangalore",
+      "state": "Karnataka",
+      "dob": "2000-12-28"
+    }
+  ],
+  "fruits": [
+    {
+      "id": "1",
+      "name": "apple",
+      "price": "170",
+      "discount": "5",
+      "image": "apple.jpg",
+      "unit": "kg",
+      "category": "orchard"
+    },
+    {
+      "id": "2",
+      "name": "banana",
+      "price": "84",
+      "image": "banana.jpg",
+      "unit": "kg",
+      "category": "tropical",
+      "discount": "2"
+    },
+    {
+      "id": "3",
+      "name": "apricot",
+      "price": "150",
+      "image": "apricot.jpg",
+      "unit": "kg",
+      "category": "stone",
+      "discount": 0
+    },
+    {
+      "id": "4",
+      "name": "dragonfruit",
+      "price": "140",
+      "discount": "10",
+      "image": "dragonfruit.jpg",
+      "unit": "piece",
+      "category": "exotic"
+    },
+    {
+      "id": "5",
+      "name": "jackfruit",
+      "price": "160",
+      "image": "jackfruit.jpg",
+      "unit": "piece",
+      "category": "tropical",
+      "discount": 0
+    },
+    {
+      "id": "6",
+      "name": "orange",
+      "price": 120,
+      "image": "orange.jpg",
+      "unit": "kg",
+      "category": "citrus"
+    },
+    {
+      "id": "8",
+      "name": "grapes",
+      "image": "grapes.jpg",
+      "price": 120,
+      "unit": "kg",
+      "category": "vine"
+    },
+    {
+      "id": "9",
+      "name": "coconut",
+      "price": 40,
+      "image": "coconut.jpg",
+      "unit": "piece",
+      "category": "tropical"
+    },
+    {
+      "id": "10",
+      "name": "strawberry",
+      "price": 240,
+      "unit": "kg",
+      "discount": 10,
+      "image": "strawberry.jpg",
+      "category": "berries"
+    },
+    {
+      "id": 1776932394421,
+      "name": "papaya",
+      "price": 39,
+      "unit": "kg",
+      "discount": 5,
+      "category": "tropical",
+      "image": "papaya.jpg",
+      "benefits": [
+        "healthy-skin"
+      ]
+    }
+  ]
+}
